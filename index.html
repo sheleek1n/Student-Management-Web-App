@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Add Student</h2>
+  <form id="studentForm">
+    <label>First Name:</label>
+    <input type="text" id="firstName"><br><br>
+
+    <label>Last Name:</label>
+    <input type="text" id="lastName"><br><br>
+
+    <label>Birthdate:</label>
+    <input type="date" id="birthdate"><br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female<br><br>
+
+    <label>Course:</label>
+    <select id="course">
+      <option>BS Computer Science</option>
+      <option>BS Data Science</option>
+      <option>BS Information Systems</option>
+      <option>BS Information Technology</option>
+    </select><br><br>
+
+    <input type="checkbox" id="consent">
+    <label>I consent that my information can be used for archiving of student record.</label><br><br>
+
+    <button type="button" onclick="addStudent()">Add</button>
+    <button type="reset">Reset</button>
+  </form>
+
+  <br>
+  <input type="text" id="searchInput" onkeyup="searchTable()" placeholder="Search by Full Name">
+
+  <table id="studentTable">
+    <thead>
+      <tr>
+        <th>Full Name</th>
+        <th>Birthdate</th>
+        <th>Age</th>
+        <th>Gender</th>
+        <th>Course</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
